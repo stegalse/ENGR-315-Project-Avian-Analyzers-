@@ -53,6 +53,39 @@ Since both p values are higher than 0.05, the null hypothesis is rejected. There
 Question 2: What area were the rail and raptor birds scavenged the most? 
 Method/Metrics: Using `pandas`, records were filtered for `rail` and `raptor` classifications within `BirdGroup` and grouped by `Extrapolation Area` to evaluate scavenging counts across geographic zones. A one-sided independent t-test was conducted to compare area-level scavenging counts between rail and raptor birds with the results being (Rail vs Raptor Area Scavenging) -> t-stat: 0.7111, p-value: 0.2408. Rail birds experienced the highest scavenging totals in the North Texas-West Louisiana area, whereas raptor birds peaked in Pensacola.
 
+Question 3: What species within each bird group was collected the most?
+In table form right now. Could be changed to a visualized plot (most likely bar graph)
+
+Collected Species per Bird Group including unidentified species
+                 Species BirdGroup  counts
+           Laughing Gull      Gull    2737
+           Brown Pelican   Pelican     622
+           Black Skimmer      Tern     303
+         Northern Gannet   Pelagic     178
+            Clapper Rail      Rail     141
+        Tricolored Heron     Wader      40
+Double-crested Cormorant Cormorant      37
+ Passerine; Unidentified      Land      36
+             Common Loon LoonGrebe      32
+              Sanderling     Shore      18
+                 Mallard Waterfowl      15
+                  Osprey    Raptor       8
+                  
+Collected Species per Bird Group excluded unidentified species
+                 Species BirdGroup  counts
+           Laughing Gull      Gull    2737
+           Brown Pelican   Pelican     622
+           Black Skimmer      Tern     303
+         Northern Gannet   Pelagic     178
+            Clapper Rail      Rail     141
+        Tricolored Heron     Wader      40
+Double-crested Cormorant Cormorant      37
+             Common Loon LoonGrebe      32
+             Rock Pigeon      Land      24
+              Sanderling     Shore      18
+                 Mallard Waterfowl      15
+                  Osprey    Raptor       8
+
 Sub-Task 7: Conclusions 
 Actions to be completed (after this phase): 
 - Add dataset to repo
