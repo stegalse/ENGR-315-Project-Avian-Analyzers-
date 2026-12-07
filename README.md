@@ -54,6 +54,8 @@ Question 2: What area were the rail and raptor birds scavenged the most?
 Method/Metrics: Using `pandas`, records were filtered for `rail` and `raptor` classifications within `BirdGroup` and grouped by `Extrapolation Area` to evaluate scavenging counts across geographic zones. A one-sided independent t-test was conducted to compare area-level scavenging counts between rail and raptor birds with the results being (Rail vs Raptor Area Scavenging) -> t-stat: 0.7111, p-value: 0.2408. Rail birds experienced the highest scavenging totals in the North Texas-West Louisiana area, whereas raptor birds peaked in Pensacola.
 
 Question 3: What species within each bird group was collected the most?
+Methods/ Metrics: Using pandas to count the number of each species collected within each bird group, then compared each to find the species with the highest bird count. 2 tables were generated, one including unidentified birds and one filtering them out. When including unidentified birds they make up the largest group of land birds collected. When filtering them out, pigeons are the most collected land bird. 
+
 In table form right now. Could be changed to a visualized plot (most likely bar graph)
 
 Collected Species per Bird Group including unidentified species
