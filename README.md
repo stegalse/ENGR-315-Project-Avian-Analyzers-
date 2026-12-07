@@ -87,7 +87,7 @@ Double-crested Cormorant Cormorant      37
               Sanderling     Shore      18
                  Mallard Waterfowl      15
                   Osprey    Raptor       8
-Did you find the relationships among the variables that you expected? Can a clear conclusion or trend be seen (yes/no)? If yes, then justify and defend the conclusion. If no, then what additional analysis or information might be required to better answer the question?
+                  
 Most collected bird in total was the Laughing Gull in the Gull group, and the least was the Osprey in the Raptor group. For someone familiar with the habits of different birds species, this wouldn't be surprising. Laughing Gulls are coastal birds that eat anything they can find [5]. A bird like that has a higher likelihood of coming across dead animals and other contaminated objects that would also be effected by the oil spill. Raptors on the other hand, specifically Osprey, eat live fish [6]. There diet leads them to come in contact with less animals effected by the oil spill. 
 
 Sub-Task 7: Conclusions 
