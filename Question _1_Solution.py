@@ -2,7 +2,13 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from scipy import stats
 
-#Question 1: How did the number of land birds vs. pelagic birds collected change over time? 
+"""
+Question 1: How did the number of land birds vs. pelagic birds collected change over time? 
+Uses 'Date Collected' and 'Bird Group'.
+
+"""
+
+# Question 1: How did the number of land birds vs. pelagic birds collected change over time? 
 
 # The data first needs to count the number of each bird group collected on each day. 
 # Using a two sample t-test, the list can be used to compare the amount of birds of each 

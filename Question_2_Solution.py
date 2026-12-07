@@ -65,7 +65,7 @@ if __name__ == "__main__":
     results = analyze_question_2('DeadCollectedBirds_Dataset.csv')
     
     # Print results
-    print("\n========== FINAL RESULTS ==========")
+    print("\n========== Question 2 Results ==========")
     for group, chi, p, dof in results:
         print(f"\n{group}")
         print(f"Chi-square: {chi:.4f}")

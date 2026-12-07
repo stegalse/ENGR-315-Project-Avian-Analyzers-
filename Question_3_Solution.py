@@ -2,11 +2,10 @@ import pandas as pd
 import scipy.stats as stats
 import matplotlib.pyplot as plt
 
-# dataset is read using pandas
-# Question 3: What species within each bird group was collected the most? 
 """
 Question 3: What species within each bird group was collected the most?
-    Uses 'Species' and 'BirdGroup'
+Uses 'Species' and 'BirdGroup'
+
 """
 
 def analyze_question_3 (file_path): 
@@ -40,7 +39,7 @@ def analyze_question_3 (file_path):
     plt.tight_layout()
     plt.show()
 
-    return top_all, top_identified
+    return top_identified
 
 analyze_question_3('DeadCollectedBirds_dataset.csv')
 
