@@ -19,8 +19,6 @@ print("Question 1: Land Birds vs Pelagic Birds (monthly totals)")
 def analyze_question_1(filepath):
     # Read the dataset using pandas:
     data = pd.read_csv(filepath, encoding='utf-8-sig')
-
-    print(data.columns.tolist())
     
     # Convert 'Date Collected' to datetime and create a year/month column:
     data['Date Collected'] = pd.to_datetime(data['Date Collected'], errors='coerce')
