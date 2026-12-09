@@ -51,7 +51,7 @@ Pelagic Birds: t = 1.8611, p = 0.1495
 Since both p values are higher than 0.05, the null hypothesis is rejected. There is no evidence that there is a meaningful statistical difference in the amount of land and pelagic birds collected per month. The t values have a difference of 1.0258 mostly due to the 2-3 months where pelagic birds were collected more, as seen in the plot. 
 
 Question 2: What area were the rail and raptor birds scavenged the most? 
-Method/Metrics: Using `pandas`, records were filtered for `rail` and `raptor` classifications within `BirdGroup` and grouped by `Extrapolation Area` to evaluate scavenging counts across geographic zones. A one-sided independent t-test was conducted to compare area-level scavenging counts between rail and raptor birds with the results being (Rail vs Raptor Area Scavenging) -> t-stat: 0.7111, p-value: 0.2408. Rail birds experienced the highest scavenging totals in the North Texas-West Louisiana area, whereas raptor birds peaked in Pensacola.
+Method/Metrics: Using `pandas`, records were filtered for `rail` and `raptor` classifications within `BirdGroup` and grouped by `Extrapolation Area` to evaluate scavenging counts across geographic zones. Then we used a goodness of fit Chi-Square test to determine the difference more specifically between both raptor and rail. Two bar charts were made each showing a specific zone and what decomposition stage each bird was in, the first bar chart shows rail whereas the second shows raptor collections. There was significant collection within the rail bird((0.0051)p<0.05) which reject the null hypothesis group rather than raptor birds ((0.3929)p>0.05) who fail to reject the null hypothesis. The relation is where scavenging took place so for rail birds who feed on coastal line substenance they had a much larger hit from the oil spill as they were ingesting spilt oil compared to raptor birds. 
 
 Question 3: What species within each bird group was collected the most?
 Methods/ Metrics: Using pandas to count the number of each species collected within each bird group, then compared each to find the species with the highest bird count. 2 tables were generated, one including unidentified birds and one filtering them out. When including unidentified birds they make up the largest group of land birds collected. When filtering them out, pigeons are the most collected land bird. 
@@ -89,15 +89,6 @@ Double-crested Cormorant Cormorant      37
                   Osprey    Raptor       8
                   
 Most collected bird in total was the Laughing Gull in the Gull group, and the least was the Osprey in the Raptor group. For someone familiar with the habits of different birds species, this wouldn't be surprising. Laughing Gulls are coastal birds that eat anything they can find [5]. A bird like that has a higher likelihood of coming across dead animals and other contaminated objects that would also be effected by the oil spill. Raptors on the other hand, specifically Osprey, eat live fish [6]. There diet leads them to come in contact with less animals effected by the oil spill. 
-
-Sub-Task 7: Conclusions 
-Actions to be completed (after this phase): 
-- Add dataset to repo
-- Convert dataset to list with useable data
-- Start answering questions
-- Start with Q3 b/c it will likely be the easiest to answer
-
-No issues encountered yet. 
 
 
 References: 
