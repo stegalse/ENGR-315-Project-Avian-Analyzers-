@@ -7,7 +7,7 @@ ENGR 315 Computational Methods in Engineering
 Project Title: Bird Insights from the Deepwater Horizon Oil Spill
 Team Name: Avian Analyzers 
 
-Sub-Task 2: Objective and Motivation
+Objective and Motivation
 Our group decided to analyze a dataset that recorded the number of dead birds collected by a Natural Resource Damage Assessment group (NRDA) after the Deepwater Horizon (DWH) oil spill. Birds are an important part of any ecosystem for a number of reasons, such as dispersing seeds, controlling pest populations, and pollinating plants. When a catastrophic human error such as an oil spill occurs, it is important to analyze how it affects the environment short- and long-term. Our group cares about the environment and would like to see how an oil spill quantitatively affects the ecosystem, specifically the birds. Most of the data collected was meant to be utilized as part of the avian injury quantification reports, recording information such as the number of birds collected, decomposition of the birds, location of collection, species, and much more. Most of the information that will likely be used for this analysis could be the date and location of collection, collector and collection group, species of bird, and position of the bird.
 Dataset: Department of the Interior - DWH NRDA Collected Dead Birds (https://catalog.data.gov/dataset/dwh-nrda-collected-dead-birds?from_hint=eyJxIjoiYmlyZHMiLCJzb3J0IjoicmVsZXZhbmNlIn0%3D) 
 
@@ -21,8 +21,7 @@ Question 3: What species within each bird group was collected the most?
 By looking at the species and bird group, we can see which species were affected the most by the oil spill. 
 This question could likely be answered by counting the number of each species within each group, then comparing those totals to find the maximum number of species within each group. For just the land bird group, either the northern cardinal or pesserine could have been collected the most. 
 
-
-Sub-Task 3 + 4: Implementation Details
+Implementation Details
 
 Question 1: How did the number of land birds vs. pelagic birds collected change over time?
 The number of land birds and pelagic birds over time, that data will help analysis because it will allow us to see how the collected birds changed over the time period they started collecting them. Found by using Panda functions to sort the .csv file by column name and creating separate columns for each bird group and counting the number of birds collected each day. Then a two-sample t-test was used to compare the average number of birds collected throughout the collection period. For the t-test, the null hypothesis states that there is no significant difference in the amount of land vs. pelagic birds collected each month. The alternative hypothesis is that there is a significant difference in the number of each bird type collected each month. If the p value for either test is lower than 0.05, then the null hypothesis is rejected and the alternative hypothesis is accepted. Python packages scipy, numpy, and matplotlib were imported for analysis. A plot comparing the number of land vs pelagic birds over time was created to visually show how the number of each bird group collected changes over time. 
@@ -39,56 +38,38 @@ Question 3: What species within each bird group was collected the most?
 Metrics to be calculated from the data: 
 The metrics that will be calculated would be the number of each species and what group they belong to. From there that would help us analyze which species of the land birds were most affected and what species of pelagic birds were most affected.
 Would first need to make separate lists for each bird group. An if/elif statement would then need to be created to count the number of birds in each species within each group. Then, another if/else statement would need to be made to compare the count for each species, where the species with the highest count would eventually be printed for each bird group. 
-We could look at populations for each species to see how the oil spill affected the bird populations, but that is not really necessary. It could add a level of complexity if needed. 
-A bar graph showing the species collected the most within each bird group could be a useful visual representation of the dataset. 
+We could look at populations for each species to see how the oil spill affected the bird populations, but that is not really necessary. It could add a level of complexity if needed. A bar graph showing the species collected the most within each bird group could be a useful visual representation of the dataset. 
 
-
-Sub-Task 6: Results 
+Results 
 
 Question 1: How did the number of land birds vs. pelagic birds collected change over time?
 Land Birds: t = 0.8353, p = 0.4454
 Pelagic Birds: t = 1.8611, p = 0.1495
 Since both p values are higher than 0.05, the null hypothesis is rejected. There is no evidence that there is a meaningful statistical difference in the amount of land and pelagic birds collected per month. The t values have a difference of 1.0258 mostly due to the 2-3 months where pelagic birds were collected more, as seen in the plot. 
 
+Figure 
+<img width="1280" height="616" alt="Figure_1 bird graph" src="https://github.com/user-attachments/assets/9b8338d0-c12f-4925-af1e-bfeab6599a23" />
+
+
 Question 2: What area were the rail and raptor birds scavenged the most? 
 Method/Metrics: Using `pandas`, records were filtered for `rail` and `raptor` classifications within `BirdGroup` and grouped by `Extrapolation Area` to evaluate scavenging counts across geographic zones. Then we used a goodness of fit Chi-Square test to determine the difference more specifically between both raptor and rail. Two bar charts were made each showing a specific zone and what decomposition stage each bird was in, the first bar chart shows rail whereas the second shows raptor collections. There was significant collection within the rail bird((0.0051)p<0.05) which reject the null hypothesis group rather than raptor birds ((0.3929)p>0.05) who fail to reject the null hypothesis. The relation is where scavenging took place so for rail birds who feed on coastal line substenance they had a much larger hit from the oil spill as they were ingesting spilt oil compared to raptor birds. 
 
+Figure
+<img width="1280" height="616" alt="Figure_2" src="https://github.com/user-attachments/assets/700fcf99-0bac-434e-9f3f-e8ec6bb8852d" />
+
+Figure 
+<img width="1280" height="616" alt="Figure_3" src="https://github.com/user-attachments/assets/41fee09d-caf6-436e-8e52-c9590a7824ca" />
+
 Question 3: What species within each bird group was collected the most?
-Methods/ Metrics: Using pandas to count the number of each species collected within each bird group, then compared each to find the species with the highest bird count. 2 tables were generated, one including unidentified birds and one filtering them out. When including unidentified birds they make up the largest group of land birds collected. When filtering them out, pigeons are the most collected land bird. 
+Methods/ Metrics: Using pandas to count the number of each species collected within each bird group, then compared each to find the species with the highest bird count. Unidentified entries were excluded.
 
-In table form right now. Could be changed to a visualized plot (most likely bar graph)
-
-Collected Species per Bird Group including unidentified species
-                 Species BirdGroup  counts
-           Laughing Gull      Gull    2737
-           Brown Pelican   Pelican     622
-           Black Skimmer      Tern     303
-         Northern Gannet   Pelagic     178
-            Clapper Rail      Rail     141
-        Tricolored Heron     Wader      40
-Double-crested Cormorant Cormorant      37
- Passerine; Unidentified      Land      36
-             Common Loon LoonGrebe      32
-              Sanderling     Shore      18
-                 Mallard Waterfowl      15
-                  Osprey    Raptor       8
-                  
-Collected Species per Bird Group excluded unidentified species
-                 Species BirdGroup  counts
-           Laughing Gull      Gull    2737
-           Brown Pelican   Pelican     622
-           Black Skimmer      Tern     303
-         Northern Gannet   Pelagic     178
-            Clapper Rail      Rail     141
-        Tricolored Heron     Wader      40
-Double-crested Cormorant Cormorant      37
-             Common Loon LoonGrebe      32
-             Rock Pigeon      Land      24
-              Sanderling     Shore      18
-                 Mallard Waterfowl      15
-                  Osprey    Raptor       8
-                  
+Figure
+<img width="166" height="180" alt="bird table" src="https://github.com/user-attachments/assets/21371a5b-2885-4c50-9a66-1b0d53ed830e" />
+             
 Most collected bird in total was the Laughing Gull in the Gull group, and the least was the Osprey in the Raptor group. For someone familiar with the habits of different birds species, this wouldn't be surprising. Laughing Gulls are coastal birds that eat anything they can find [5]. A bird like that has a higher likelihood of coming across dead animals and other contaminated objects that would also be effected by the oil spill. Raptors on the other hand, specifically Osprey, eat live fish [6]. There diet leads them to come in contact with less animals effected by the oil spill. 
+
+Figure
+<img width="1280" height="616" alt="Figure_5" src="https://github.com/user-attachments/assets/4f9bc936-2129-49f1-a433-2558c68bf765" />
 
 
 References: 
