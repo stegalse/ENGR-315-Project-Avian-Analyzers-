@@ -67,16 +67,16 @@ The rail bird group had a p-value less than the level of significance, so the nu
 The raptor bird group had a p-value greater than the level of significance, so it fails to reject the null hypothesis. the area where raptors birds were collected did not relate to the level of scavenging. There were far less raptor birds collected in this assessment, and they are predators, so it makes sense that the scavenging level was unrelated to the area these birds were found. 
 The relation is where scavenging took place, so for rail birds who feed on coastal line sustenance they had a much larger hit from the oil spill as they were ingesting spilt oil compared to raptor birds. 
 
-
 Question 3: What species within each bird group was collected the most?
+
+The data is displayed in both a table and bar graph. The most collected bird in total was the Laughing Gull in the Gull group, and the least was the Osprey in the Raptor group. These results make sense since Laughing Gulls are coastal birds that are opportunistic omnivores, meaning they eat anything they can find [5]. They’re more likely to eat other dead animals affected by the oil spill, causing them to become sick and increasing oil contamination in their species. Raptors like Ospreys, eat live fish [6]. While some fish would experience the effects of the oil spill, the remaining fish who survived might not have been as affected so Ospreys diets weren’t contaminated the same way other bird groups were. 
+
 Figure 4: Table of Highest Collected Species in Each Bird Groups 
+
 <img width="166" height="180" alt="bird table" src="https://github.com/user-attachments/assets/21371a5b-2885-4c50-9a66-1b0d53ed830e" />
              
 Figure 5: Bar graph of Highest Collected Species in Each Bird Groups 
 <img width="1280" height="616" alt="Figure_5" src="https://github.com/user-attachments/assets/4f9bc936-2129-49f1-a433-2558c68bf765" />
-
-The data is displayed in both a table and bar graph. The most collected bird in total was the Laughing Gull in the Gull group, and the least was the Osprey in the Raptor group. These results make sense since Laughing Gulls are coastal birds that are opportunistic omnivores, meaning they eat anything they can find [5]. They’re more likely to eat other dead animals affected by the oil spill, leading to them becoming sick and spreading more oil contamination in their species. Raptors on the other hand, specifically Osprey, eat live fish [6]. While some fish would experience the effects of the oil spill, the remaining fish who survived might not have been as affected so Ospreys diets weren’t contaminated the same way other bird groups were. 
-
 
 References: 
 [1] 	“BP Deepwater Horizon gulf oil spill spreads from Louisiana to the beaches of Alabama and Florida,” The Telegraph. Accessed: Dec. 06, 2026. [Online]. Available: https://www.telegraph.co.uk/news/earth/earthpicturegalleries/7810862/BP-Deepwater-Horizon-gulf-oil-spill-spreads-from-Louisiana-to-the-beaches-of-Alabama-and-Florida.html?image=4. 
