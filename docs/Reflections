@@ -19,14 +19,14 @@ or going through each line. But, I think I learned a lot through this project. I
 Deepwater Horizon Oil Spill at the beginning of the semester, nor did I know the depth of the effect it had on the environment. 
 I also learned how to take a raw data file, an excel file, and sort through the information and get useful information from it. 
 We definitely could have asked more difficult and complex questions, and honestly if we had to redo the project I would have 
-chosen completely new things to explore. One thing thathappened pretty frequently with this project over the semester was 
-time management issues. Almost every time we had to turn inpart of the project, we waited until the day it was due to even start it. 
+chosen completely new things to explore. One thing that happened pretty frequently with this project over the semester was 
+time management issues. Almost every time we had to turn in part of the project, we waited until the day it was due to even start it. 
 Of course, we always underestimated how much time it would take to fully and completely complete each aspect of the project. 
 However, some of the code we used was not covered in depth in class, like some of the pandas we used or the statistics tests. 
 We got good as researching how to perform those tests and researching about the oil spill in general. The only thing I would 
 recommend to change in future lectures/labs is more practice in class using the code. We got a lot of lectures and 
-while they were informative, it is sometimes hard to see how the codeactually works without seeing it in action. 
-There were in-class examples for pretty much every topic, but we never reallysaw them being used in class. 
+while they were informative, it is sometimes hard to see how the code actually works without seeing it in action. 
+There were in-class examples for pretty much every topic, but we never really saw them being used in class. 
 
 Flint Gashaw
 When the project was anounced I was a bit intimidated with having to decide on a data set and the questions we wanted to analyze. 
@@ -46,3 +46,15 @@ we have a chance to ask questions when they come up. The lectures helped with un
 certain applications. I liked the varity of data we got to use in our homeworks and assessments. 
 
 Jillian Davis
+Working on the deepwater horizon avian injury project taught me a lot about handling a dataset and applying coding to environmental issues. 
+At first, picking the right dataset and turning broad ideas into detailed analytical questions took some trial and error. sorting through dense data 
+and figuring out which metrics mattered required a lot of careful thinking. Time management was my biggest hurdle. even when there was a week or two between 
+submission deadlines, I often pushed starting closer to the due date which in the end result showed me how long the coding/analysis would take. 
+Using python and working through data handling tools came with a major learning curve, I had to do a lot of researching and testing to get comfortable with 
+the program. For future versions of the course, more hands on practice during class or scheduled meeting time would help. seeing examples and walking through pieces 
+of coding/how it runs did make it a bit easier to catch mistakes and ask questions early on. Overall I had enjoyed this project as it was very in depth to what was 
+taught in class, it informed me a lot on how this specific incident had such a large impact on the surrounding wildlife while I did thoroughly enjoy this project if 
+given the opportunity to redo it I would choose a new topic. While I dont think my study habits have changed much over the semester, I did improve on my research 
+abilities. While the lectures did help in their own way and were very resourceful when needing help with homework or assignments it was hard to picture the whole coding 
+piece working how it should coming from someone who was brand new to using python. Overall, I really enjoyed this class and being able to choose our project/ what to
+research all of the assignments were insightful to concepts covered in class. 
